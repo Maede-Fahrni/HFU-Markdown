@@ -6,3 +6,6 @@ Der HFU-Workspace dient der Aufnahme von Dateien für die Markdown Aufgabenstell
 - Readme
 - systembeschreibung_chatGPT.md
 - systembeschreibung_claude.md
+
+## GitHub Repository
+[Markdown GitHub Repository](https://github.com/Maede-Fahrni/HFU-Markdown)
