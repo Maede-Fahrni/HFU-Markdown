@@ -10,6 +10,8 @@ Der HFU-Workspace dient der Aufnahme von Dateien für die Markdown Aufgabenstell
 - systembeschreibung_chatGPT.md
 - systembeschreibung_claude.md
 - Drucken_mit_Badge.md
+- ADR-001.md
+- vorfall-01.md
 
 ## GitHub Repository
 
