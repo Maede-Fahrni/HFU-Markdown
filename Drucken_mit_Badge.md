@@ -1,5 +1,14 @@
 # Drucken mit Badge
 
+## Aufgabe
+
+Luca schickt ein Dokument an den Bürodrucker. Der Druck
+startet, sobald er seinen Badge ans Gerät hält. Bis dahin kann er
+den Auftrag löschen. Gibt er ihn bis am Abend nicht frei, löscht ihn
+das System automatisch.
+Was kann nach dem Absenden aus Lucas Druckauftrag werden?
+Was löst die jeweilige Änderung aus?
+
 Hier wird das Flussdiagramm gezeichnet
 
 ```mermaid
