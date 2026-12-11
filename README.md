@@ -12,6 +12,7 @@ Der HFU-Workspace dient der Aufnahme von Dateien für die Markdown Aufgabenstell
 - Drucken_mit_Badge.md
 - ADR-001.md
 - vorfall-01.md
+- ADR-001_separiert.md
 
 ## GitHub Repository
 
